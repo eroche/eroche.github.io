@@ -14,7 +14,7 @@ Interest in language and languages can easily become obsesive. It is for me. Her
 * The origin of language (I am very much of the Daniel L. Everett school on that matter): can parsing and formal syntax analysis help plot a plausible, and, ideally, testable, path of language evolution? (at the scale of human evolution; not at the century or millenia scale, which is a different kind of question)
 * More generally, what is the nature of language? 
 
-# Recent Work (NLP)
+# Selected Work in Natural Language Processing
 
 ## [What Is Language? An Algebraic Approach to Its Geometry](https://arxiv.org/abs/2612.17492)
 
@@ -23,6 +23,14 @@ Interest in language and languages can easily become obsesive. It is for me. Her
 How much of human language can be explained by our ability to superimpose abstract symbols on a sequence of sounds? I have spent much of the past decade exploring this question. In this paper, I introduce γ-spaces to formalize this seemingly simple ability and explore its surprisingly rich consequences, from syntactic analysis to the reconstruction of information left implicit in discourse.
 
 Comments are welcome!
+
+## [Finite-State Language Processing](https://mitpress.mit.edu/9780262527705/finite-state-language-processing/)
+
+*Edited by Emmanuel Roche and Yves Schabes, MIT Press, 1997*
+
+How far can one go in processing natural language with finite-state automata and transducers? In this volume, Yves Schabes and I brought together many of the researchers who pioneered the use of finite-state methods in computational linguistics, with applications ranging from morphology and syntactic analysis to information extraction and speech recognition. Much of my subsequent work on language has its roots in these ideas.
+
+[MIT Press](https://mitpress.mit.edu/9780262527705/finite-state-language-processing/) · [Amazon](https://www.amazon.com/dp/0262527707)
 
 # Work on Secondary Language Acquisition (Chinese)
 
