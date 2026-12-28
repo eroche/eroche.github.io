@@ -16,19 +16,13 @@ Interest in language and languages can easily become obsesive. It is for me. Her
 
 # Recent Work (NLP)
 
-## Parsing with Geometric Transductions
+## [What Is Language? An Algebraic Approach to Its Geometry](https://arxiv.org/abs/2612.17492)
 
-Symbolic parsing is possible! This is a large part of what I have been working on this past few years and I will be releasing a sequence of drafts (comments welcome).
+*Emmanuel Roche, December 2026, arXiv:2612.17492*
 
-[Emmanuel Roche. 2023. (I) Finite-State Representation of Geometric Transductions. DRAFT](geo_trans/geo_trans1/DRAFT_20230608_geo_trans1.pdf)
+How much of human language can be explained by our ability to superimpose abstract symbols on a sequence of sounds? I have spent much of the past decade exploring this question. In this paper, I introduce γ-spaces to formalize this seemingly simple ability and explore its surprisingly rich consequences, from syntactic analysis to the reconstruction of information left implicit in discourse.
 
-## Transformer/Symbolic Hyridization with Finite-State Transducers
-
-Deep learning has long been opposed to the kind of symbolic processing that was developed during the first decades of natural language processing. Geoffrey Hinton declared in his Turing price acceptance speech (2018) that deep learning has won and symbolic processing has lost. I think that language is more probably a combination of both approaches. It is possible to combine these approaches with transformers and the kind of finite-state transducers alluded to in the previous section. 
-
-Here is a preview about what this current work:
-
-[Emmanuel Roche. 2023. Transformer/Symbolic Hyridization with Finite-State Transducers. WORK IN PROGRESS](hybrid/hybrid1/WORK_IN_PROGRES_hybrid1.pdf)
+Comments are welcome!
 
 # Work on Secondary Language Acquisition (Chinese)
 
